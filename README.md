@@ -1,10 +1,10 @@
-[career_pathway.png]
+![Career pathway](career_pathway.png)
 # Bitgoeul (Chloe) Kim
 
 **PhD Student, Computer Engineering @ Iowa State University** · Computer Vision · Multimodal Foundation Models · Self-Supervised Learning
 
-[[https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white]](https://www.linkedin.com/in/bitgoeul-chloekimb24a6b217)
-[[https://img.shields.io/badge/Email-goeul8604%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white]](mailto:goeul8604@gmail.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=flat&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/bitgoeul-chloekimb24a6b217)
+[![Email](https://img.shields.io/badge/Email-goeul8604%40gmail.com-EA4335?style=flat&logo=gmail&logoColor=white)](mailto:goeul8604@gmail.com)
 
 I build and adapt vision foundation models for Earth observation — pretraining multimodal masked autoencoders at scale, cross-modal generation with diffusion models, and downstream prediction from satellite and UAV imagery. Graduating Fall 2027; seeking Summer 2027 research internships in computer vision.
 
@@ -37,12 +37,12 @@ CNNs on 22,043 soybean plots for maturity classification; 84.9% four-class accur
 
 ## Stack
 
-[https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white]
-[https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white]
-[https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black]
-[https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white]
-[https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white]
-[https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white]
-[https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black]
+![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat&logo=huggingface&logoColor=black)
+![OpenCV](https://img.shields.io/badge/OpenCV-5C3EE8?style=flat&logo=opencv&logoColor=white)
+![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
+![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
 
 Distributed training (PyTorch DDP, Slurm, multi-GPU HPC) · Google Earth Engine · C/C++ · SQL
