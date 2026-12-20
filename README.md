@@ -50,5 +50,15 @@ Anonymized case study and clean-room Python simulation of a 4-service production
 ![CUDA](https://img.shields.io/badge/CUDA-76B900?style=flat&logo=nvidia&logoColor=white)
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat&logo=amazonwebservices&logoColor=white)
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=flat&logo=linux&logoColor=black)
+![PyTorch DDP](https://img.shields.io/badge/PyTorch%20DDP-EE4C2C?style=flat&logo=pytorch&logoColor=white)
+![Slurm](https://img.shields.io/badge/Slurm-00599C?style=flat&logo=slurm&logoColor=white)
+![Multi-GPU HPC](https://img.shields.io/badge/Multi--GPU%20HPC-76B900?style=flat&logo=nvidia&logoColor=white)
+![Google Earth Engine](https://img.shields.io/badge/Google%20Earth%20Engine-4285F4?style=flat&logo=googleearthengine&logoColor=white)
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
+![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logoColor=white)
+
+
+
 
 Distributed training (PyTorch DDP, Slurm, multi-GPU HPC) · Google Earth Engine · C/C++ · SQL
