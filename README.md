@@ -16,7 +16,7 @@ Masked autoencoder pretrained on 8M+ Earth-observation samples (Sentinel-1/2 + w
 #### Cross-modal diffusion inpainting
 Conditional diffusion model reconstructing missing Sentinel-1 SAR imagery from Sentinel-2 optical inputs.
 
-#### [EO foundation model adaptation (TerraMind)](https://github.com/Coooni/terramind)
+#### EO foundation model adaptation (TerraMind)
 Frozen vs. fine-tuned [TerraMind](https://github.com/Coooni/terramind) representations for *field-level* corn yield from Sentinel-1/2 — test R² 0.679 (MAE 12.22 bu/acre) on ~600 fields × 24 weekly bins.
 
 #### In-season trait prediction at breeding scale
@@ -28,9 +28,6 @@ CNNs on 22,043 soybean plots for maturity classification; 84.9% four-class accur
 ## Before the PhD
 
 4+ years as a Software Engineer at Lam Research (semiconductor manufacturing) — built C#/.NET applications and SQL Server databases for factory monitoring and issue tracking, collaborating with teams across Korea, Malaysia, and the U.S. I came to research with production-software habits: versioned pipelines, reproducible experiments, and code other people can run.
-
-#### [ChangeFlow CCB — work instruction change control engine](https://github.com/Coooni/changeflow-ccb)
-Anonymized architecture case study and clean-room Python reference implementation inspired by a production C#/.NET WPF + SQL Server change-control system (~37K LOC). Highlights 4-layer separation with mockable repositories, a multi-stage approval/rework state machine, cached RBAC, bilingual EN/KO UI logic, and cycle-time audit exports.
 
 ## Publications
 
