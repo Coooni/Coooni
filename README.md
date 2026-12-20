@@ -29,6 +29,9 @@ CNNs on 22,043 soybean plots for maturity classification; 84.9% four-class accur
 
 4+ years as a Software Engineer at Lam Research (semiconductor manufacturing) — built C#/.NET applications and SQL Server databases for factory monitoring and issue tracking, collaborating with teams across Korea, Malaysia, and the U.S. I came to research with production-software habits: versioned pipelines, reproducible experiments, and code other people can run.
 
+#### [ChangeFlow CCB — work instruction change control engine](https://github.com/Coooni/changeflow-ccb)
+Anonymized architecture case study and clean-room Python reference implementation inspired by a production C#/.NET WPF + SQL Server change-control system (~37K LOC). Highlights 4-layer separation with mockable repositories, a multi-stage approval/rework state machine, cached RBAC, bilingual EN/KO UI logic, and cycle-time audit exports.
+
 ## Publications
 
 - **Kim, B.**\*, Blair, S., Jubery, Z., Sarkar, S., Singh, A. (2025). Soybean maturity prediction using two-dimensional contour plots from drone-based time series imagery. *The Plant Phenome Journal*. [doi:10.1002/ppj2.70036](https://doi.org/10.1002/ppj2.70036) — \*co-first author
