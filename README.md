@@ -57,8 +57,3 @@ Anonymized case study and clean-room Python simulation of a 4-service production
 ![C](https://img.shields.io/badge/C-A8B9CC?style=flat&logo=c&logoColor=white)
 ![C++](https://img.shields.io/badge/C%2B%2B-00599C?style=flat&logo=cplusplus&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat&logoColor=white)
-
-
-
-
-Distributed training (PyTorch DDP, Slurm, multi-GPU HPC) · Google Earth Engine · C/C++ · SQL
